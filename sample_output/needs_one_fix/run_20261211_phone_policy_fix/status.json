@@ -1,0 +1,37 @@
+{
+  "run_id": "run_20261211_phone_policy_fix",
+  "status": "ready_for_review",
+  "current_step": "export",
+  "finished_steps": [
+    "load_config",
+    "research",
+    "planning",
+    "writer",
+    "safety",
+    "compliance",
+    "code_checks",
+    "evaluator",
+    "revision",
+    "safety",
+    "compliance",
+    "code_checks",
+    "evaluator",
+    "export"
+  ],
+  "try_number": 2,
+  "revision_count": 1,
+  "max_tries": 3,
+  "agent_states": {
+    "research": "done",
+    "planning": "done",
+    "writer": "done",
+    "safety": "done",
+    "compliance": "done",
+    "evaluator": "done",
+    "revision": "done"
+  },
+  "error": null,
+  "reviewer_role": null,
+  "review_note": null,
+  "reviewed_at": null
+}

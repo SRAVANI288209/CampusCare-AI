@@ -1,0 +1,9 @@
+{
+  "passed": true,
+  "critical_count": 0,
+  "major_count": 0,
+  "minor_count": 0,
+  "issues": [],
+  "gate_failures": [],
+  "validation_blockers": []
+}

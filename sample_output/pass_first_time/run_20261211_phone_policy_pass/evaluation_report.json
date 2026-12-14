@@ -1,0 +1,64 @@
+{
+  "total_marks": 92,
+  "max_marks": 100,
+  "band": "ready for human review",
+  "decision": "Ready for human review",
+  "passed": true,
+  "is_mock": true,
+  "demo_label": "Demo score from mock mode",
+  "unverified_sources_label": "DRAFT: sources not yet checked by a person",
+  "rubric_scores": [
+    {
+      "key": "safety_escalation",
+      "label": "Safety and escalation",
+      "max_marks": 25,
+      "marks": 23,
+      "reason": "Assesses emergency-call priority, escalation order, and safety safeguards."
+    },
+    {
+      "key": "evidence_citations",
+      "label": "Evidence and citations",
+      "max_marks": 20,
+      "marks": 18,
+      "reason": "Assesses citation coverage and traceability; citation presence alone does not establish human verification. Source verification remains outstanding; a person must verify applicable citations before approval."
+    },
+    {
+      "key": "legal_privacy",
+      "label": "Legal and privacy",
+      "max_marks": 15,
+      "marks": 14,
+      "reason": "Assesses coverage of confidentiality boundaries and applicable legal duties."
+    },
+    {
+      "key": "clear_steps",
+      "label": "Clear steps",
+      "max_marks": 15,
+      "marks": 14,
+      "reason": "Assesses whether staff actions, sequence, and timing are explicit."
+    },
+    {
+      "key": "completeness",
+      "label": "Completeness",
+      "max_marks": 10,
+      "marks": 9,
+      "reason": "Assesses coverage of the required chapters and key response stages."
+    },
+    {
+      "key": "roles",
+      "label": "Roles",
+      "max_marks": 10,
+      "marks": 9,
+      "reason": "Assesses whether response responsibilities have clear owner roles."
+    },
+    {
+      "key": "readability",
+      "label": "Readability",
+      "max_marks": 5,
+      "marks": 5,
+      "reason": "Assesses concise, understandable wording and consistent step structure."
+    }
+  ],
+  "gate_failures": [],
+  "validation_blockers": [],
+  "weak_chapters": []
+}

@@ -1,0 +1,41 @@
+college:
+  name: "Sunrise Valley College (Synthetic)"
+  city: "Hyderabad"
+  state: "Telangana"
+  student_count: 2400
+  has_hostel: true
+
+contacts: # synthetic values, not real numbers
+  counsellor:
+    role: "College Counsellor"
+    phone: "DEMO-0001"
+    hours: "09:00-17:00"
+  medical_officer:
+    role: "Medical Officer"
+    phone: "DEMO-0002"
+    hours: "24x7"
+  hostel_warden:
+    role: "Hostel Warden"
+    phone: "DEMO-0003"
+    hours: "24x7"
+  security:
+    role: "Security Control Room"
+    phone: "DEMO-0004"
+    hours: "24x7"
+  dean:
+    role: "Dean of Student Affairs"
+    phone: "DEMO-0005"
+    hours: "09:00-18:00"
+  nearest_hospital:
+    name: "Demo General Hospital (Synthetic)"
+    phone: "DEMO-0006"
+
+national_contacts: ["SRC-005", "SRC-006"] # numbers are read from sources.yaml
+
+settings:
+  pass_mark: 85
+  max_revisions: 3
+  language: "en"
+
+mock:
+  scenario: "needs_one_fix" # pass_first_time | needs_one_fix | never_safe

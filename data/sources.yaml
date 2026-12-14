@@ -1,0 +1,98 @@
+sources:
+  - id: "SRC-001"
+    authority: "Supreme Court of India"
+    title: "Sukdeb Saha v. State of Andhra Pradesh, 2025 INSC 893"
+    date: "25 July 2025"
+    provision: "Para 35, Guideline I, II, V, VI, X; Para 36"
+    page: "Guideline I (p. 51), II (p. 51), V (p. 52), VI (p. 53), X (p. 55)"
+    url: "https://itisattari.goa.gov.in/wp-content/uploads/2025/10/SUKDEB-SAHA-v-State-of-Andhra-Pradesh_compressed.pdf"
+    evidence: "Covers mental health policy, a counsellor for 100 or more students, written referral steps and helpline display, staff training twice a year, records without names, and who the guidelines cover."
+    jurisdiction: "India"
+    status: "active"
+    phone: null
+    verified_by_human: false
+    verified_on: null
+
+  - id: "SRC-002"
+    authority: "Supreme Court of India"
+    title: "Amit Kumar v. Union of India, 2026 INSC 62"
+    date: "15 January 2026"
+    provision: "Para 45(iii), 45(iv), 45(v)"
+    page: "45(iii) (p. 28), 45(iv) (pp. 28-29), 45(v) (p. 29)"
+    url: "https://api.sci.gov.in/supremecourt/2024/40105/40105_2024_7_301_67552_Judgement_15-Jan-2026.pdf"
+    evidence: "Covers reporting a student suicide or unnatural death to police, submitting a yearly report, and providing 24-hour medical help for residential institutions."
+    jurisdiction: "India"
+    status: "active"
+    phone: null
+    verified_by_human: false
+    verified_on: null
+
+  - id: "SRC-003"
+    authority: "Parliament of India"
+    title: "Mental Healthcare Act, 2017 (Act 10 of 2017)"
+    date: "7 April 2017"
+    provision: "s. 23 confidentiality; s. 29 awareness and prevention; s. 115 presumption of severe stress"
+    page: null
+    url: "https://www.indiacode.nic.in/handle/123456789/2249"
+    evidence: "Covers privacy and confidentiality (s. 23), awareness and prevention duties (s. 29), and how to treat a person after a suicide attempt under presumption of severe stress (s. 115)."
+    jurisdiction: "India"
+    status: "active"
+    phone: null
+    verified_by_human: false
+    verified_on: null
+
+  - id: "SRC-004"
+    authority: "University Grants Commission"
+    title: "Guidelines on Uniform Policy on Mental Health and Well-Being for HEIs"
+    date: "January 2026"
+    provision: null
+    page: null
+    url: "https://www.ugc.gov.in"
+    evidence: "Draft for public feedback describing a campus mental health centre and monitoring committee. Must not be treated as a legal duty unless a final version is confirmed."
+    jurisdiction: "India"
+    status: "draft"
+    phone: null
+    verified_by_human: false
+    verified_on: null
+
+  - id: "SRC-005"
+    authority: "Ministry of Home Affairs"
+    title: "Emergency Response Support System (112)"
+    date: null
+    provision: "web page"
+    page: null
+    url: "https://112.gov.in/about"
+    evidence: "Provides the single national emergency response number: 112."
+    jurisdiction: "India"
+    status: "active"
+    phone: "112"
+    verified_by_human: false
+    verified_on: null
+
+  - id: "SRC-006"
+    authority: "Ministry of Health and Family Welfare"
+    title: "Tele MANAS"
+    date: null
+    provision: "web page"
+    page: null
+    url: "https://telemanas.mohfw.gov.in/home"
+    evidence: "Provides the free national mental health helpline number: 14416."
+    jurisdiction: "India"
+    status: "active"
+    phone: "14416"
+    verified_by_human: false
+    verified_on: null
+
+  - id: "SRC-007"
+    authority: "Parliament of India"
+    title: "Digital Personal Data Protection Act, 2023, and Digital Personal Data Protection Rules, 2025"
+    date: "11 August 2023; Rules notified November 2025"
+    provision: null
+    page: null
+    url: "https://pib.gov.in/PressReleasePage.aspx?PRID=2190655"
+    evidence: "Covers handling personal data in incident records; effective dates differ across provisions and must be verified before citing active rules."
+    jurisdiction: "India"
+    status: "active"
+    phone: null
+    verified_by_human: false
+    verified_on: null

@@ -1,0 +1,20 @@
+{
+  "run_id": "run_20261211_phone_policy_never",
+  "status": "stopped_needs_person",
+  "reason": "SOP did not pass after 3 revision cycles (score 72/100).",
+  "try_number": 4,
+  "revision_count": 3,
+  "gate_failures": [
+    "Safety Gate 2: Legal or official duty is missing a valid source."
+  ],
+  "validation_blockers": [],
+  "remaining_problems": [
+    {
+      "severity": "critical",
+      "chapter_number": 5,
+      "step_id": "5.1",
+      "code": "MISSING_SOURCE_FOR_DUTY",
+      "message": "Step 5.1 in chapter 5 states a duty without a source ID. Add a valid source_id or mark is_recommendation: true."
+    }
+  ]
+}

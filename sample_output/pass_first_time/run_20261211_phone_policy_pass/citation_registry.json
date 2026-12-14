@@ -1,0 +1,108 @@
+[
+  {
+    "source_id": "SRC-001",
+    "title": "Sukdeb Saha v. State of Andhra Pradesh, 2025 INSC 893",
+    "authority": "Supreme Court of India",
+    "url": "https://itisattari.goa.gov.in/wp-content/uploads/2025/10/SUKDEB-SAHA-v-State-of-Andhra-Pradesh_compressed.pdf",
+    "status": "active",
+    "verified_by_human": false,
+    "cited_in_chapters": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      11,
+      12
+    ]
+  },
+  {
+    "source_id": "SRC-002",
+    "title": "Amit Kumar v. Union of India, 2026 INSC 62",
+    "authority": "Supreme Court of India",
+    "url": "https://api.sci.gov.in/supremecourt/2024/40105/40105_2024_7_301_67552_Judgement_15-Jan-2026.pdf",
+    "status": "active",
+    "verified_by_human": false,
+    "cited_in_chapters": [
+      2,
+      5,
+      7,
+      9,
+      12
+    ]
+  },
+  {
+    "source_id": "SRC-003",
+    "title": "Mental Healthcare Act, 2017 (Act 10 of 2017)",
+    "authority": "Parliament of India",
+    "url": "https://www.indiacode.nic.in/handle/123456789/2249",
+    "status": "active",
+    "verified_by_human": false,
+    "cited_in_chapters": [
+      1,
+      3,
+      4,
+      6,
+      8,
+      10,
+      11
+    ]
+  },
+  {
+    "source_id": "SRC-004",
+    "title": "Guidelines on Uniform Policy on Mental Health and Well-Being for HEIs",
+    "authority": "University Grants Commission",
+    "url": "https://www.ugc.gov.in",
+    "status": "draft",
+    "verified_by_human": false,
+    "cited_in_chapters": [
+      1,
+      2,
+      10,
+      12
+    ]
+  },
+  {
+    "source_id": "SRC-005",
+    "title": "Emergency Response Support System (contact number withheld pending human verification)",
+    "authority": "Ministry of Home Affairs",
+    "url": "https://112.gov.in/about",
+    "status": "active",
+    "verified_by_human": false,
+    "cited_in_chapters": [
+      4,
+      5,
+      7
+    ]
+  },
+  {
+    "source_id": "SRC-006",
+    "title": "Tele MANAS",
+    "authority": "Ministry of Health and Family Welfare",
+    "url": "https://telemanas.mohfw.gov.in/home",
+    "status": "active",
+    "verified_by_human": false,
+    "cited_in_chapters": [
+      4,
+      5,
+      6,
+      10
+    ]
+  },
+  {
+    "source_id": "SRC-007",
+    "title": "Digital Personal Data Protection Act, 2023, and Digital Personal Data Protection Rules, 2025",
+    "authority": "Parliament of India",
+    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2190655",
+    "status": "active",
+    "verified_by_human": false,
+    "cited_in_chapters": [
+      8,
+      9
+    ]
+  }
+]

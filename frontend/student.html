@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Student behaviour description and review">
+  <title>CampusCare — Student Guidance</title>
+  <link rel="stylesheet" href="/static/student.css">
+</head>
+<body>
+  <header class="portal-header">
+    <a class="portal-brand" href="/student">CampusCare <span>Student</span></a>
+  </header>
+  <main class="portal-shell">
+    <section class="notice" role="note">
+      <strong>If there is immediate danger, seek immediate human or emergency assistance now. Do not wait for this tool.</strong>
+      CampusCare does not contact emergency services. This page does not diagnose anyone.
+    </section>
+    <h1>Student guidance</h1>
+    <p class="lead">Describe what you have observed in your own words. Guidance uses CampusCare's existing safety rules. No approved student-facing SOP is currently available.</p>
+    <div id="student-message" class="message" role="status" aria-live="polite"></div>
+    <section id="student-auth" class="grid" aria-label="Student account">
+      <form id="student-login-form" class="card">
+        <h2>Student Login</h2>
+        <label for="student-login-email">Email</label>
+        <input id="student-login-email" type="email" autocomplete="username" required>
+        <label for="student-login-password">Password</label>
+        <input id="student-login-password" type="password" autocomplete="current-password" required>
+        <button type="submit">Log in</button>
+      </form>
+      <form id="student-registration-form" class="card">
+        <h2>Student Registration</h2>
+        <label for="student-name">Student name</label>
+        <input id="student-name" type="text" maxlength="120" autocomplete="name" required>
+        <label for="student-email">Email</label>
+        <input id="student-email" type="email" autocomplete="email" required>
+        <label for="student-password">Password (12+ characters)</label>
+        <input id="student-password" type="password" minlength="12" maxlength="256" autocomplete="new-password" required>
+        <button type="submit">Create account</button>
+      </form>
+    </section>
+    <section id="student-dashboard" class="is-hidden" aria-label="Student dashboard">
+      <div class="card identity-card">
+        <div>
+          <h2 id="student-welcome">Student Dashboard</h2>
+          <p class="muted">Your entries are private to your student account.</p>
+        </div>
+        <button id="student-logout" class="secondary" type="button">Sign out</button>
+      </div>
+      <section class="card" aria-labelledby="behaviour-heading">
+        <h2 id="behaviour-heading">Describe Your Friend's Observed Behaviour</h2>
+        <form id="behaviour-form">
+          <label for="behaviour-description">Observed behaviour</label>
+          <textarea id="behaviour-description" maxlength="5000" rows="8" required></textarea>
+          <button type="submit">Generate Safety Guidance</button>
+        </form>
+      </section>
+      <section class="card" aria-labelledby="reports-heading">
+        <h2 id="reports-heading">Your reports</h2>
+        <div id="student-reports" class="stack"></div>
+      </section>
+    </section>
+  </main>
+  <script src="/static/student.js" defer></script>
+</body>
+</html>

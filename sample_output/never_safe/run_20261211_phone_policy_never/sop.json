@@ -1,0 +1,438 @@
+{
+  "college_name": "Sunrise Valley College (Synthetic)",
+  "city": "Hyderabad",
+  "state": "Telangana",
+  "has_hostel": true,
+  "generated_with_mock": true,
+  "unverified_sources": true,
+  "chapters": [
+    {
+      "number": 1,
+      "title": "Introduction and Scope",
+      "purpose": "Define why Sunrise Valley College (Synthetic) (Hyderabad, Telangana) maintains a Mental Wellness Crisis Response SOP, whom it covers, and what responsible college personnel must not do.",
+      "steps": [
+        {
+          "id": "1.1",
+          "text": "Apply this SOP across all academic, administrative, and residential areas of Sunrise Valley College (Synthetic) (2400 students; hostel active: Yes) for enrolled students and hostel residents, with operational responsibilities assigned to designated responders.",
+          "owner_role": "Dean of Student Affairs",
+          "time_limit": "Standing policy",
+          "source_ids": [
+            "SRC-001"
+          ],
+          "is_recommendation": true
+        },
+        {
+          "id": "1.2",
+          "text": "Restrict responsible personnel's actions to calm support, escalation, referral, and safe documentation; exclude medical diagnosis or clinical therapy by non-clinical personnel.",
+          "owner_role": "College Counsellor",
+          "time_limit": "At all times",
+          "source_ids": [
+            "SRC-001",
+            "SRC-003"
+          ],
+          "is_recommendation": true
+        },
+        {
+          "id": "1.3",
+          "text": "Review campus wellness resources each semester with the student affairs committee as a proactive campus practice.",
+          "owner_role": "Dean of Student Affairs",
+          "time_limit": "Each semester",
+          "source_ids": [
+            "SRC-004"
+          ],
+          "is_recommendation": true
+        }
+      ],
+      "warnings": [
+        "This SOP supports college student awareness and preparedness while describing safe actions for responsible college personnel; it is not a chatbot or medical protocol.",
+        "Staff must never diagnose conditions, prescribe treatment, or describe methods of self-harm."
+      ]
+    },
+    {
+      "number": 2,
+      "title": "Roles and Responsibilities",
+      "purpose": "Assign primary and backup duties for every crisis response role at Sunrise Valley College (Synthetic).",
+      "steps": [
+        {
+          "id": "2.1",
+          "text": "Consider planning qualified counselling coverage proportionate to student needs via College Counsellor (DEMO-0001, 09:00-17:00); designate Dean of Student Affairs (DEMO-0005) as an escalation backup when the counsellor is in session. Verify any claimed staffing ratio before treating it as mandatory.",
+          "owner_role": "Dean of Student Affairs",
+          "time_limit": "Continuous",
+          "source_ids": [
+            "SRC-001"
+          ],
+          "is_recommendation": true
+        },
+        {
+          "id": "2.2",
+          "text": "Consider arranging appropriate medical triage coverage through Medical Officer (DEMO-0002, 24x7), with Demo General Hospital (Synthetic) (DEMO-0006) as a referral option. Verify any claimed 24-hour legal requirement before treating it as mandatory.",
+          "owner_role": "Medical Officer",
+          "time_limit": "24x7",
+          "source_ids": [
+            "SRC-002"
+          ],
+          "is_recommendation": true
+        },
+        {
+          "id": "2.3",
+          "text": "Designate Hostel Warden (DEMO-0003, 24x7) and Security Control Room (DEMO-0004, 24x7) as mutual backups for campus perimeter and hostel safety.",
+          "owner_role": "Security Control Room",
+          "time_limit": "24x7",
+          "source_ids": [
+            "SRC-002"
+          ],
+          "is_recommendation": true
+        },
+        {
+          "id": "2.4",
+          "text": "Convene a campus mental wellness coordination meeting each month to verify backup rosters.",
+          "owner_role": "Dean of Student Affairs",
+          "time_limit": "Monthly",
+          "source_ids": [
+            "SRC-004"
+          ],
+          "is_recommendation": true
+        }
+      ],
+      "warnings": [
+        "Every primary role must have an active backup contact listed before semester start."
+      ]
+    },
+    {
+      "number": 3,
+      "title": "Recognising Mental Distress",
+      "purpose": "Help college students notice observable signs of distress early\u2014without diagnosing.",
+      "steps": [
+        {
+          "id": "3.1",
+          "text": "College students may notice non-clinical signs such as prolonged exam stress, severe sleeplessness, repeated missed classes, sudden withdrawal, or distress reported by a worried friend; do not diagnose or infer an illness.",
+          "owner_role": "Faculty / Staff First Responder",
+          "time_limit": "Immediate observation",
+          "source_ids": [
+            "SRC-001",
+            "SRC-003"
+          ],
+          "is_recommendation": true
+        },
+        {
+          "id": "3.2",
+          "text": "Respond calmly and compassionately to any expression of hopelessness or distress following an attempt. Do not blame, judge, or treat the person as a disciplinary issue. Arrange prompt support from qualified professionals.",
+          "owner_role": "College Counsellor",
+          "time_limit": "Immediate",
+          "source_ids": [
+            "SRC-003"
+          ],
+          "is_recommendation": true
+        },
+        {
+          "id": "3.3",
+          "text": "Provide faculty advisors with a non-clinical checklist to notice exam stress and peer concern early.",
+          "owner_role": "College Counsellor",
+          "time_limit": "Start of term",
+          "source_ids": [],
+          "is_recommendation": true
+        }
+      ],
+      "warnings": [
+        "Do not diagnose any mental health condition or label a student clinically."
+      ]
+    },
+    {
+      "number": 4,
+      "title": "Initial Crisis Response",
+      "purpose": "Define calm, safe first steps when a student is in acute distress or crisis.",
+      "steps": [
+        {
+          "id": "4.1",
+          "text": "Move to a quiet, safe space, speak calmly, listen without judgment, and stay with the person\u2014do not leave a person in immediate danger alone\u2014while summoning College Counsellor (DEMO-0001) or Medical Officer (DEMO-0002).",
+          "owner_role": "First Responder Staff",
+          "time_limit": "Immediate (0-5 minutes)",
+          "source_ids": [
+            "SRC-001",
+            "SRC-003"
+          ],
+          "is_recommendation": true
+        },
+        {
+          "id": "4.2",
+          "text": "If a worried friend reports an urgent concern, thank them calmly, verify location, and initiate immediate staff accompaniment. For a life-threatening emergency, follow the institution's approved emergency procedure. SRC-005 and SRC-006 contact details are pending human verification; do not display or share their numbers until verified.",
+          "owner_role": "College Counsellor",
+          "time_limit": "Within 5 minutes",
+          "source_ids": [
+            "SRC-001",
+            "SRC-005",
+            "SRC-006"
+          ],
+          "is_recommendation": true
+        },
+        {
+          "id": "4.3",
+          "text": "Remove obvious physical hazards from the immediate area calmly without using force unless required to prevent imminent harm.",
+          "owner_role": "Security Control Room",
+          "time_limit": "Immediate",
+          "source_ids": [],
+          "is_recommendation": true
+        }
+      ],
+      "warnings": [
+        "Never leave a person in immediate danger alone.",
+        "Never describe methods of self-harm or question a distressed person aggressively."
+      ]
+    },
+    {
+      "number": 5,
+      "title": "Emergency Escalation",
+      "purpose": "State when to escalate, whom to call, and how to alert responders without delaying emergency services.",
+      "steps": [
+        {
+          "id": "5.1",
+          "text": "For any life-threatening emergency, call the national emergency contact immediately; do not wait for or seek prior approval from Medical Officer. In parallel, alert Medical Officer (DEMO-0002) and Security Control Room (DEMO-0004). Human source verification is required before approval.",
+          "owner_role": "First Responder Staff",
+          "time_limit": "Immediately",
+          "source_ids": [],
+          "is_recommendation": false
+        },
+        {
+          "id": "5.2",
+          "text": "Notify Dean of Student Affairs (DEMO-0005) for transfer to Demo General Hospital (Synthetic) (DEMO-0006).",
+          "owner_role": "Dean of Student Affairs",
+          "time_limit": "Within 10 minutes",
+          "source_ids": [
+            "SRC-002"
+          ],
+          "is_recommendation": true
+        }
+      ],
+      "warnings": [
+        "In a life-threatening emergency, follow the institution's approved procedure immediately; do not wait for the Medical Officer."
+      ]
+    },
+    {
+      "number": 6,
+      "title": "Professional Referral",
+      "purpose": "Provide a clear written referral path to the campus counsellor or external hospital and track follow-up.",
+      "steps": [
+        {
+          "id": "6.1",
+          "text": "Issue a written referral slip directing the student to College Counsellor (DEMO-0001, 09:00-17:00) for non-emergency distress such as persistent exam stress, or directly to Demo General Hospital (Synthetic) (DEMO-0006) for clinical assessment.",
+          "owner_role": "College Counsellor",
+          "time_limit": "Same day",
+          "source_ids": [
+            "SRC-001",
+            "SRC-003"
+          ],
+          "is_recommendation": true
+        },
+        {
+          "id": "6.2",
+          "text": "Confirm arrival at the referred professional service and record a scheduled follow-up check-in within 48 hours. Do not state helpline contact details or service hours from a source that is pending human verification.",
+          "owner_role": "College Counsellor",
+          "time_limit": "Within 48 hours",
+          "source_ids": [
+            "SRC-001",
+            "SRC-006"
+          ],
+          "is_recommendation": true
+        }
+      ],
+      "warnings": [
+        "Display national helpline numbers only after the source is human-verified and the current value is configured; otherwise show contact information as pending without a number."
+      ]
+    },
+    {
+      "number": 7,
+      "title": "Hostel and After-Hours Response",
+      "purpose": "Specify night, weekend, and holiday steps when day offices are closed.",
+      "steps": [
+        {
+          "id": "7.1",
+          "text": "When a hostel crisis occurs at night or on weekends, the floor representative or peer must immediately alert Hostel Warden (DEMO-0003, 24x7) and stay near the student until staff arrive.",
+          "owner_role": "Hostel Warden",
+          "time_limit": "Immediate (0-5 minutes)",
+          "source_ids": [
+            "SRC-002"
+          ],
+          "is_recommendation": true
+        },
+        {
+          "id": "7.2",
+          "text": "For any life-threatening hostel emergency, follow the institution's approved emergency procedure immediately; do not wait for or seek prior approval from Medical Officer. Use a national contact only after its active registry entry is human-verified and configured. In parallel, alert Medical Officer (DEMO-0002) and Security Control Room (DEMO-0004). If the initial responder is someone else, notify Hostel Warden. Coordinate emergency transport to Demo General Hospital (Synthetic) (DEMO-0006), then log a handover to College Counsellor (DEMO-0001).",
+          "owner_role": "First Responder Staff / Hostel Warden",
+          "time_limit": "Immediately",
+          "source_ids": [
+            "SRC-001",
+            "SRC-002",
+            "SRC-005"
+          ],
+          "is_recommendation": true
+        }
+      ],
+      "warnings": [
+        "Hostel staff must never wait until morning during an acute night crisis."
+      ]
+    },
+    {
+      "number": 8,
+      "title": "Privacy and Confidentiality",
+      "purpose": "Define who may know incident information and explain the legal limits of confidentiality.",
+      "steps": [
+        {
+          "id": "8.1",
+          "text": "Inform students and worried friends of the limits of confidentiality and do not promise full secrecy; explain that distress disclosures are kept confidential on a strict need-to-know basis, except when sharing with Medical Officer, College Counsellor, or Demo General Hospital (Synthetic) is required to protect life and safety.",
+          "owner_role": "College Counsellor",
+          "time_limit": "At intake",
+          "source_ids": [
+            "SRC-001",
+            "SRC-003"
+          ],
+          "is_recommendation": true
+        },
+        {
+          "id": "8.2",
+          "text": "Limit digital and paper access to crisis records to authorized responders only, handling personal data strictly in line with applicable Indian data protection rules once verified.",
+          "owner_role": "Dean of Student Affairs",
+          "time_limit": "Ongoing",
+          "source_ids": [
+            "SRC-003",
+            "SRC-007"
+          ],
+          "is_recommendation": true
+        }
+      ],
+      "warnings": [
+        "Staff must never promise full secrecy when safety or legal reporting duties require escalation."
+      ]
+    },
+    {
+      "number": 9,
+      "title": "Incident Documentation",
+      "purpose": "Specify what to record, who may view records, and how to follow verified reporting procedures.",
+      "steps": [
+        {
+          "id": "9.1",
+          "text": "Record date, time, location, responder roles, actions taken, and referral status using de-identified case codes without student names in summary wellness registers stored by College Counsellor.",
+          "owner_role": "College Counsellor",
+          "time_limit": "Within 12 hours",
+          "source_ids": [
+            "SRC-001",
+            "SRC-007"
+          ],
+          "is_recommendation": true
+        },
+        {
+          "id": "9.2",
+          "text": "Follow applicable law and the institution's reporting procedures as confirmed by an authorized person. Do not assume this SOP establishes a universal police-reporting or annual-reporting obligation, recipient, or deadline; verify those details through the institution's authorized channel.",
+          "owner_role": "Dean of Student Affairs",
+          "time_limit": "As specified by verified procedures",
+          "source_ids": [
+            "SRC-002"
+          ],
+          "is_recommendation": true
+        }
+      ],
+      "warnings": [
+        "Keep routine counselling and distress logs without personal student names where required."
+      ]
+    },
+    {
+      "number": 10,
+      "title": "Post-Crisis Support",
+      "purpose": "Guide safe return to study after crisis care and support affected friends and staff.",
+      "steps": [
+        {
+          "id": "10.1",
+          "text": "Coordinate a gentle return-to-class plan with College Counsellor (DEMO-0001) and Dean of Student Affairs (DEMO-0005), arranging academic adjustments and follow-up check-ins after medical clearance.",
+          "owner_role": "College Counsellor",
+          "time_limit": "Prior to class return",
+          "source_ids": [
+            "SRC-003"
+          ],
+          "is_recommendation": true
+        },
+        {
+          "id": "10.2",
+          "text": "Offer structured emotional support and debriefing to a worried friend, hostel peers, and staff responders affected by a critical incident. Share Tele MANAS contact details only after the source and current number are human-verified.",
+          "owner_role": "College Counsellor",
+          "time_limit": "Within 24-72 hours",
+          "source_ids": [
+            "SRC-006"
+          ],
+          "is_recommendation": true
+        },
+        {
+          "id": "10.3",
+          "text": "Invite the student to opt into periodic campus wellness check-ins during their return semester.",
+          "owner_role": "College Counsellor",
+          "time_limit": "First month back",
+          "source_ids": [
+            "SRC-004"
+          ],
+          "is_recommendation": true
+        }
+      ],
+      "warnings": [
+        "Return-to-class transitions must be supportive and free of punitive questioning."
+      ]
+    },
+    {
+      "number": 11,
+      "title": "College Student Awareness and Preparedness",
+      "purpose": "Recommend student awareness topics and a proposed preparedness schedule.",
+      "steps": [
+        {
+          "id": "11.1",
+          "text": "Consider offering college students awareness sessions on noticing observable signs without diagnosing, listening supportively, checking immediate safety, and contacting responsible personnel. Explain that immediate danger requires immediate human or emergency assistance; verify sources before describing any schedule or duty as mandatory.",
+          "owner_role": "College Counsellor",
+          "time_limit": "As scheduled by the institution",
+          "source_ids": [
+            "SRC-001",
+            "SRC-003"
+          ],
+          "is_recommendation": true
+        },
+        {
+          "id": "11.2",
+          "text": "Consider a student-facing preparedness discussion using synthetic exam-stress and after-hours scenarios, with responsible personnel explaining how to seek help.",
+          "owner_role": "College Counsellor",
+          "time_limit": "As scheduled by the institution",
+          "source_ids": [],
+          "is_recommendation": true
+        }
+      ],
+      "warnings": [
+        "Students should not be expected to diagnose or manage a crisis; reinforce safe connection to responsible personnel."
+      ]
+    },
+    {
+      "number": 12,
+      "title": "Review and Approval",
+      "purpose": "Establish scheduled SOP review dates, governance checks, and the formal human sign-off table.",
+      "steps": [
+        {
+          "id": "12.1",
+          "text": "Plan to review this SOP every 12 months and after any major campus incident as an internal good-practice cycle. Verify any external review or reporting obligation before treating it as mandatory.",
+          "owner_role": "Dean of Student Affairs",
+          "time_limit": "Annually",
+          "source_ids": [
+            "SRC-001",
+            "SRC-002"
+          ],
+          "is_recommendation": true
+        },
+        {
+          "id": "12.2",
+          "text": "Submit the reviewed SOP to the campus mental wellness monitoring committee and executive head for formal dated sign-off.",
+          "owner_role": "Dean of Student Affairs",
+          "time_limit": "Before publication",
+          "source_ids": [
+            "SRC-004"
+          ],
+          "is_recommendation": true
+        }
+      ],
+      "warnings": [
+        "This SOP remains a draft until verified sources are confirmed and an authorized human signs off."
+      ]
+    }
+  ]
+}

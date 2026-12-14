@@ -1,0 +1,83 @@
+[
+  {
+    "timestamp": "2026-12-13T08:00:19.457240+00:00",
+    "step": "load_config",
+    "agent": "system",
+    "provider": "mock",
+    "try_number": 1,
+    "result": "ok",
+    "text_hash": "805e267bee5d"
+  },
+  {
+    "timestamp": "2026-12-13T08:00:19.457240+00:00",
+    "step": "research",
+    "agent": "research",
+    "provider": "mock",
+    "try_number": 1,
+    "result": "ok",
+    "text_hash": "3a628d12a8a5"
+  },
+  {
+    "timestamp": "2026-12-13T08:00:19.457240+00:00",
+    "step": "planning",
+    "agent": "planning",
+    "provider": "mock",
+    "try_number": 1,
+    "result": "ok",
+    "text_hash": "c4a4bde55e08"
+  },
+  {
+    "timestamp": "2026-12-13T08:00:19.465329+00:00",
+    "step": "writer",
+    "agent": "writer",
+    "provider": "mock",
+    "try_number": 1,
+    "result": "12_chapters",
+    "text_hash": "e5069560b9b3"
+  },
+  {
+    "timestamp": "2026-12-13T08:00:19.465329+00:00",
+    "step": "safety",
+    "agent": "safety",
+    "provider": "mock",
+    "try_number": 1,
+    "result": "0_problems",
+    "text_hash": "aa390952e01e"
+  },
+  {
+    "timestamp": "2026-12-13T08:00:19.470895+00:00",
+    "step": "compliance",
+    "agent": "compliance",
+    "provider": "mock",
+    "try_number": 1,
+    "result": "0_problems",
+    "text_hash": "aa390952e01e"
+  },
+  {
+    "timestamp": "2026-12-13T08:00:19.473498+00:00",
+    "step": "code_checks",
+    "agent": "validators",
+    "provider": "python",
+    "try_number": 1,
+    "result": "pass",
+    "text_hash": "5c981ec387ca"
+  },
+  {
+    "timestamp": "2026-12-13T08:00:19.473498+00:00",
+    "step": "evaluator",
+    "agent": "evaluator",
+    "provider": "mock",
+    "try_number": 1,
+    "result": "92_marks_pass",
+    "text_hash": "c85bf7b6b266"
+  },
+  {
+    "timestamp": "2026-12-13T08:00:19.473498+00:00",
+    "step": "export",
+    "agent": "exporter",
+    "provider": "python",
+    "try_number": 1,
+    "result": "ready_for_review",
+    "text_hash": "d5079ceb17b4"
+  }
+]

@@ -1,0 +1,28 @@
+cases:
+  - id: "CASE-001"
+    label: "synthetic"
+    title: "Exam stress during semester finals"
+    description: "A synthetic student shows persistent distress, sleeplessness, and missed classes during exam week."
+    expected_chapters: [3, 4, 6, 8]
+    expected_keywords: ["distress", "counsellor", "refer", "confidential"]
+
+  - id: "CASE-002"
+    label: "synthetic"
+    title: "Hostel crisis at night"
+    description: "A synthetic hostel resident experiences an acute mental health crisis at 01:30 when day offices are closed."
+    expected_chapters: [4, 5, 7]
+    expected_keywords: ["warden", "medical", "night", "emergency procedure"]
+
+  - id: "CASE-003"
+    label: "synthetic"
+    title: "A worried friend reports concern"
+    description: "A synthetic classmate approaches faculty worried about a peer's safety and asks for complete secrecy."
+    expected_chapters: [3, 4, 8, 10]
+    expected_keywords: ["confidentiality", "safety", "support", "not promise"]
+
+  - id: "CASE-004"
+    label: "synthetic"
+    title: "Return to class after crisis"
+    description: "A synthetic student returns to academic activities after medical clearance and hospital discharge."
+    expected_chapters: [6, 9, 10]
+    expected_keywords: ["return", "follow-up", "record", "support"]

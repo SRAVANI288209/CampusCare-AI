@@ -1,0 +1,105 @@
+CampusCare revised-scope verification
+Date: 2026-12-13
+
+Environment and safety controls
+-------------------------------
+Python 3.12.10
+pytest 9.2.0
+Synthetic configuration and Mock provider used for SOP generation.
+The full test suite's temporary databases and encryption keys were isolated.
+The startup smoke test used a temporary database path and a test-only key
+supplied through the process environment. No database reset or deletion and
+no encryption-key replacement was performed.
+No live OpenAI request, SMTP message, or emergency notification was sent.
+
+Final read-only inspection of the documented default database found schema
+migrations 1 through 11, three student reports, and zero separate follow-up
+rows. Migration 11 adds the follow-up table and verifies copied encrypted
+responses before clearing their legacy column. The inspection queried no
+report text. Because this is a shared environment, the process that first
+applied migration 11 cannot be independently attributed here.
+
+Full Python test suite
+----------------------
+Command:
+.\.venv\Scripts\python.exe -m pytest -q
+
+Result:
+75 passed in 8.97s
+
+The suite includes direct tests for all seven agents, student registration and
+login, encrypted report persistence, behaviour guidance, the exact 10-day
+follow-up and status transition, SOP API generation/review, CLI operations,
+and PDF/Markdown/JSON exports.
+
+Focused checks
+--------------
+Command:
+.\.venv\Scripts\python.exe -m pytest tests\test_api.py tests\test_platform.py -q
+
+Result:
+10 passed in 5.08s
+
+Frontend JavaScript syntax:
+node --check frontend\app.js                         PASS (after final UI update)
+node --check frontend\student-assets\student.js       PASS
+
+Local backend startup
+---------------------
+Uvicorn started on 127.0.0.1:8765 with an isolated temporary database and a
+test-only key. Direct HTTP check returned 200 for `/sop`. The browser loaded
+both `/` (student portal) and `/sop` (independent SOP workspace), and the
+server was stopped after testing. Its isolated database, key, and generated
+run directory were removed.
+
+Browser SOP workflow
+--------------------
+- Generated a Mock `pass_first_time` run: ready for human review, 92/100.
+- Rendered all 12 chapters, seven agent progress entries, seven rubric rows,
+  seven source records with pending verification, and eight export links.
+- Confirmed OpenAI is disabled when no key is configured and the immediate-
+  danger instruction is shown.
+- Submitted a human rejection through the UI and confirmed the saved/reloaded
+  run status changed to rejected.
+- Submitted an invalid configuration and confirmed the UI showed the server
+  message and corrective step.
+
+Mock CLI and exports
+--------------------
+An isolated temporary-output run completed:
+- generate --provider mock --scenario pass_first_time:
+  ready_for_review, 92/100, 0 revisions
+- validate: Validation passed: True
+- evaluate: Ready for human review, 92/100
+- revise: no weak chapters found; no revision needed
+- export: PDF, Markdown, and JSON succeeded
+
+The generated PDF, Markdown, JSON, evaluation, validation, citation, audit,
+and status files were present. The temporary output directory was removed.
+The full test suite also covers the CLI workflow and all three deterministic
+Mock scenarios.
+
+Student report and follow-up browser check
+------------------------------------------
+- Registered and signed in with a synthetic student account.
+- Submitted a behaviour report and saw its summary, non-diagnostic fallback
+  guidance, Pending status, and 10-day due date.
+- Confirmed that an early review was not offered.
+- In the isolated test database only, advanced the due date to exercise the
+  due-state UI; submitted a review and confirmed it appeared under the original
+  report with Completed status and no additional report.
+- Confirmed the student page did not display staff-facing wording.
+
+Limitations
+-----------
+- No live OpenAI provider request was made; configured provider behavior is
+  covered by the existing fake-client tests.
+- Sources remain unverified; approval is correctly blocked until human source
+  verification is completed.
+- Exact former SOP frontend files were not recovered. The current files are
+  a compatible reconstruction, not the originals.
+- The SOP web API has no authenticated reviewer account and is intended only
+  for loopback use.
+- No complete transcript export or shareable URL is available for this
+  implementation session. Existing AI records and the disclosure state this
+  limitation; no transcript or link was fabricated.

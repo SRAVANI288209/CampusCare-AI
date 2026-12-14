@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="CampusCare SOP generation and human review workspace">
+  <title>CampusCare — SOP Workspace</title>
+  <link rel="stylesheet" href="/sop-static/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="/sop">CampusCare <span>AI</span></a>
+    <a href="/">Student workflow</a>
+  </header>
+  <main class="shell">
+    <section class="intro">
+      <p class="eyebrow">Independent SOP workspace</p>
+      <h1>Mental Wellness Crisis Response SOP</h1>
+      <p>
+        Generate a draft for college-student awareness and preparedness.
+        Counsellor, medical officer, hostel warden, and other responsible
+        personnel remain operational roles in the procedure.
+      </p>
+      <p class="safety-note">
+        Generated content is not legal or clinical advice and is never approved
+        automatically. Human source verification and review remain required.
+      </p>
+      <p id="provider-health" class="muted" role="status">Checking provider configuration…</p>
+    </section>
+
+    <aside class="safety-note" role="note">
+      This workspace is not an emergency service. For immediate danger, seek
+      immediate human or emergency assistance; do not wait for SOP generation.
+    </aside>
+
+    <ol id="workflow-steps" class="workflow-steps" aria-label="SOP workflow">
+      <li class="active">College details</li>
+      <li>Progress</li>
+      <li>Result</li>
+      <li>Human review</li>
+    </ol>
+
+    <div id="workspace-message" class="message" role="status" aria-live="polite"></div>
+
+    <section class="panel" aria-labelledby="generate-heading">
+      <h2 id="generate-heading">Generate a draft SOP</h2>
+      <p class="muted">
+        The editor starts with synthetic example data. Do not enter real student,
+        patient, or personal information.
+      </p>
+      <form id="generate-form">
+        <label for="provider">LLM provider</label>
+        <select id="provider">
+          <option value="mock">Deterministic Mock (offline)</option>
+          <option value="openai" id="openai-option">OpenAI (requires configured credentials)</option>
+        </select>
+
+        <label for="scenario">Mock scenario</label>
+        <select id="scenario">
+          <option value="needs_one_fix">Needs one revision</option>
+          <option value="pass_first_time">Pass first time</option>
+          <option value="never_safe">Stops for human checks</option>
+        </select>
+
+        <label for="config-json">SOP configuration (JSON)</label>
+        <textarea id="config-json" rows="18" spellcheck="false" required></textarea>
+        <button id="generate-button" type="submit">Create SOP</button>
+      </form>
+    </section>
+
+    <section class="panel" aria-labelledby="runs-heading">
+      <h2 id="runs-heading">Saved SOP runs</h2>
+      <div id="run-list" class="stack"></div>
+    </section>
+
+    <section id="run-panel" class="panel is-hidden" aria-labelledby="result-heading">
+      <h2 id="result-heading">SOP run</h2>
+      <div id="run-status" role="status" aria-live="polite"></div>
+      <div id="agent-progress" class="stack" aria-label="Agent progress"></div>
+      <section id="result-summary" class="subpanel is-hidden" aria-label="Run summary"></section>
+      <div id="result-tabs" class="is-hidden">
+        <div class="tabs" role="tablist" aria-label="SOP result sections">
+          <button type="button" role="tab" aria-selected="true" aria-controls="chapters-panel" data-panel="chapters-panel">SOP</button>
+          <button type="button" role="tab" aria-selected="false" aria-controls="checks-panel" data-panel="checks-panel">Checks and rubric</button>
+          <button type="button" role="tab" aria-selected="false" aria-controls="sources-panel" data-panel="sources-panel">Sources</button>
+          <button type="button" role="tab" aria-selected="false" aria-controls="downloads-panel" data-panel="downloads-panel">Downloads</button>
+        </div>
+        <section id="chapters-panel" class="tab-panel stack" role="tabpanel" aria-label="SOP chapters"></section>
+        <section id="checks-panel" class="tab-panel stack is-hidden" role="tabpanel" aria-label="Validation and evaluation checks"></section>
+        <section id="sources-panel" class="tab-panel stack is-hidden" role="tabpanel" aria-label="Sources"></section>
+        <section id="downloads-panel" class="tab-panel stack is-hidden" role="tabpanel" aria-label="Run downloads"></section>
+      </div>
+      <section id="review-section" class="subpanel is-hidden" aria-labelledby="review-heading">
+        <h3 id="review-heading">Human review</h3>
+        <p id="review-blocker" class="muted"></p>
+        <form id="review-form">
+          <label for="reviewer-role">Reviewer role</label>
+          <input id="reviewer-role" maxlength="120" required
+                 placeholder="For example, College Counsellor">
+          <label for="review-decision">Decision</label>
+          <select id="review-decision">
+            <option value="rejected">Reject / return for changes</option>
+            <option value="approved">Approve</option>
+          </select>
+          <label for="review-note">Review note</label>
+          <textarea id="review-note" maxlength="2000" rows="4"></textarea>
+          <button type="submit">Save human review</button>
+        </form>
+      </section>
+    </section>
+  </main>
+  <script src="/sop-static/app.js" defer></script>
+</body>
+</html>
